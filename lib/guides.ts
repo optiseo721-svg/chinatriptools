@@ -13,7 +13,8 @@ export const guideGroups = [
     guides: [
       { href: "/es/internet-esim-china/", title: "Internet y eSIM en China", description: "Opciones de conexión móvil para viajeros." },
       { href: "/es/como-pagar-en-china/", title: "Cómo pagar en China", description: "Prepara y prueba tus métodos de pago." },
-      { href: "/es/enchufes-en-china/", title: "Enchufes en China", description: "Adaptadores, tomas y voltaje de tus aparatos." }
+      { href: "/es/enchufes-en-china/", title: "Enchufes en China", description: "Adaptadores, tomas y voltaje de tus aparatos." },
+      { href: "/es/como-usar-didi-en-china/", title: "Cómo usar DiDi en China", description: "Registro, recogida, pago y alternativas para tus trayectos." }
     ]
   },
   {
