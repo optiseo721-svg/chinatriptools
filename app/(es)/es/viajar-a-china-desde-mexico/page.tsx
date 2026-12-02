@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 import { ArticleHero, Checklist, ContentSection, FAQSection, InlineToolCta } from "@/components/ArticleBlocks";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -7,6 +8,12 @@ import { TrackedExternalLink } from "@/components/TrackedExternalLink";
 import { TrackedLink } from "@/components/TrackedLink";
 
 const reviewedAt = "2026-10-12";
+
+const arrivalCardSource = {
+  label: "Administración Nacional de Inmigración: tarjeta de entrada",
+  href: "https://es.nia.gov.cn/n32407/n32456/c191584/content.html",
+  note: "Instrucciones en español y enlace oficial para completar gratis la tarjeta de entrada."
+};
 
 const officialSources = [
   {
@@ -23,7 +30,8 @@ const officialSources = [
     label: "Embajada de China en México: tarifas de visa",
     href: "https://mx.china-embassy.gov.cn/esp/LSFW/avisos/202512/t20251225_11787250.htm",
     note: "Aviso sobre la reducción temporal de tarifas, anunciada hasta el 31 de diciembre de 2026."
-  }
+  },
+  arrivalCardSource
 ];
 
 const faqs = [
@@ -102,8 +110,59 @@ export default function MexicoPage() {
           ctaEventLabel="mexico_hero"
           reviewedAt={reviewedAt}
           reviewedLabel="Revisado el 12 de octubre de 2026"
+          image={{
+            src: "/images/articles/viajar-a-china-desde-mexico/airport-cover.png",
+            alt: "Viajeros con maletas en una terminal de salidas internacionales",
+            width: 1672,
+            height: 941
+          }}
         />
         <article className="content-wrap py-8">
+          <ContentSection title="Requisitos para viajar a China desde México">
+            <Checklist
+              items={[
+                "Pasaporte mexicano vigente. Si vas a solicitar una visa, revisa la validez y las páginas en blanco que pide la Embajada.",
+                "Visa según tu motivo de viaje o, si viajas en tránsito, confirmación de que tu ruta cumple las condiciones aplicables.",
+                "Billetes, itinerario y datos del alojamiento a mano para el viaje.",
+                "Tarjeta de entrada para extranjeros, si corresponde a tu caso."
+              ]}
+            />
+            <p className="mt-5">
+              El formulario, la foto y los comprobantes de la solicitud de visa se presentan al tramitar la visa. La tarjeta de entrada es una declaración para el control migratorio al llegar a China y no sustituye la visa.
+            </p>
+            <p className="mt-4">
+              Puedes completar gratis la tarjeta antes de viajar en el{` `}
+              <TrackedExternalLink
+                href="https://s.nia.gov.cn/ArrivalCardFillingPC/"
+                eventLabel="mexico_source:arrival_card_form"
+                className="font-bold text-blue-700 underline decoration-blue-300 underline-offset-2"
+              >
+                formulario oficial de la NIA
+              </TrackedExternalLink>
+              . También puedes rellenarla al llegar, en un dispositivo del puerto de entrada o en papel, según las{` `}
+              <TrackedExternalLink
+                href={arrivalCardSource.href}
+                eventLabel={`mexico_source:${arrivalCardSource.label}`}
+                className="font-bold text-blue-700 underline decoration-blue-300 underline-offset-2"
+              >
+                instrucciones de la NIA en español
+              </TrackedExternalLink>
+              .
+            </p>
+            <figure className="mt-5 overflow-hidden rounded-xl border border-slate-200">
+              <Image
+                src="/images/articles/viajar-a-china-desde-mexico/arrival-card-instructions.png"
+                alt="Pantalla de instrucciones del portal oficial de la tarjeta de entrada a China, con el botón I AGREE"
+                width={2532}
+                height={1512}
+                className="h-auto w-full"
+              />
+              <figcaption className="px-4 py-3 text-sm leading-6 text-slate-600">
+                Pantalla inicial del portal de la Administración Nacional de Inmigración de China. El botón «I AGREE» permite continuar al formulario.
+              </figcaption>
+            </figure>
+          </ContentSection>
+
           <ContentSection title="Respuesta rápida: visa para China desde México">
             <p>
               Si viajas desde México a China continental por turismo en un itinerario directo, no des por hecho que existe una exención general de visa. Confirma primero la categoría que aplica a tu pasaporte, motivo, fechas y ruta. La Embajada de China en México publica el proceso de solicitud y los documentos de cada categoría.
