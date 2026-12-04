@@ -68,7 +68,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Visa para China desde México: requisitos, trámite y preparación",
+  title: "Visa para China desde México: requisitos",
   description:
     "Guía para mexicanos que viajan a China: visa para turismo, trámite en México, documentos básicos, tránsito de 240 horas y preparación del primer día.",
   authors: [{ name: "Equipo editorial de China Trip Tools" }],
