@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/es/que-ver-en-shenzhen/",
     "/es/mejor-epoca-para-viajar-a-china/",
     "/es/visa-para-china/",
+    "/es/tarjeta-de-llegada-a-china/",
     "/es/viajar-a-china-desde-argentina/",
     "/es/viajar-a-china-desde-espana/",
     "/es/viajar-a-china-desde-mexico/",
@@ -29,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/es/cookies/"
   ].map((path) => ({
     url: `${siteUrl}${path}`,
-    lastModified: path === "/es/como-usar-didi-en-china/" ? new Date("2026-11-25") : path === "/es/que-ver-en-shenzhen/" ? new Date("2026-11-20") : path === "/es/viajar-a-china-desde-espana/" ? new Date("2026-11-18") : path === "/es/ruta-china-15-dias/" ? new Date("2026-11-17") : path === "/es/guias/" ? new Date("2026-11-10") : path === "/es/mejor-epoca-para-viajar-a-china/" ? new Date("2026-10-27") : path === "/es/trenes-en-china/" ? new Date("2026-10-19") : lastModified,
+    lastModified: ["/es/tarjeta-de-llegada-a-china/", "/es/guias/", "/es/viajar-a-china-desde-mexico/"].includes(path) ? new Date("2026-12-09") : path === "/es/como-usar-didi-en-china/" ? new Date("2026-11-25") : path === "/es/que-ver-en-shenzhen/" ? new Date("2026-11-20") : path === "/es/viajar-a-china-desde-espana/" ? new Date("2026-11-18") : path === "/es/ruta-china-15-dias/" ? new Date("2026-11-17") : path === "/es/mejor-epoca-para-viajar-a-china/" ? new Date("2026-10-27") : path === "/es/trenes-en-china/" ? new Date("2026-10-19") : lastModified,
     changeFrequency: path.includes("checker") ? "monthly" : "weekly",
     priority: path === "/es/" ? 1 : 0.8
   }));

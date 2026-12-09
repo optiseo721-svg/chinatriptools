@@ -149,6 +149,17 @@ export default function MexicoPage() {
               </TrackedExternalLink>
               .
             </p>
+            <p className="mt-4">
+              Consulta cómo preparar tus datos y quién está exento en la{` `}
+              <TrackedLink
+                href="/es/tarjeta-de-llegada-a-china/"
+                eventLabel="mexico_internal:arrival_card_guide"
+                className="font-bold text-blue-700 underline decoration-blue-300 underline-offset-2"
+              >
+                guía de la tarjeta de llegada a China
+              </TrackedLink>
+              .
+            </p>
             <figure className="mt-5 overflow-hidden rounded-xl border border-slate-200">
               <Image
                 src="/images/articles/viajar-a-china-desde-mexico/arrival-card-instructions.png"

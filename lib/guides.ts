@@ -4,6 +4,7 @@ export const guideGroups = [
     description: "Comprueba los requisitos de entrada y prepara los primeros pasos del viaje.",
     guides: [
       { href: "/es/visa-para-china/", title: "Visa para China", description: "Una guía general para comprobar qué requisitos te corresponden." },
+      { href: "/es/tarjeta-de-llegada-a-china/", title: "Tarjeta de llegada a China", description: "Cómo rellenar el formulario de entrada a China y quién está exento." },
       { href: "/es/lista-para-viajar-a-china/", title: "Lista para viajar a China", description: "Lo que conviene tener listo antes de aterrizar." }
     ]
   },
