@@ -13,9 +13,14 @@ const coverImage = "/images/articles/viajar-a-china-desde-argentina/argentina-ch
 
 const officialSources = [
   {
-    label: "Embajada de China en Argentina: aviso sobre la exención de visado",
+    label: "Administración Nacional de Inmigración: prórroga de la exención para 49 países",
+    href: "https://en.nia.gov.cn/n147418/n147463/c243290/content.html",
+    note: "Aviso del 1 de diciembre de 2026. Prorroga hasta el 31 de diciembre de 2028 la exención unilateral de hasta 30 días para los 49 países de la lista."
+  },
+  {
+    label: "Embajada de China en Argentina: aviso histórico de 2025",
     href: "https://ar.china-embassy.gov.cn/esp/lszl/sggg/202511/t20251104_11746388.htm",
-    note: "Vigencia, países incluidos, motivos de viaje y límite de estancia."
+    note: "Documenta la prórroga anterior, hasta el 31 de diciembre de 2026, que figura en la captura de esta guía."
   },
   {
     label: "Embajada de China en Argentina: preguntas frecuentes",
@@ -43,7 +48,7 @@ const faqs = [
   {
     question: "¿Los argentinos necesitan visa para viajar a China?",
     answer:
-      "Según la información publicada por la Embajada de China en Argentina y revisada el 15 de octubre de 2026, los titulares de pasaporte ordinario argentino pueden entrar sin visa por turismo, negocios, visitas, intercambios o tránsito de hasta 30 días. La vigencia anunciada llega hasta el 31 de diciembre de 2026. Verifica de nuevo la fuente oficial antes de salir, porque la regla depende del documento, el motivo y la fecha del viaje."
+      "Los titulares de pasaporte ordinario argentino pueden entrar sin visa hasta el 31 de diciembre de 2028 para turismo, negocios, visitas a familiares o amigos, intercambios o tránsito de hasta 30 días."
   },
   {
     question: "¿Qué viajes no están cubiertos por esa exención?",
@@ -164,7 +169,7 @@ export default function ArgentinaTravelPage() {
           "Guía práctica para verificar requisitos y preparar vuelos, internet, pagos, hotel y transporte antes de viajar desde Argentina a China.",
         image: `${siteUrl}${coverImage}`,
         datePublished: "2026-09-13",
-        dateModified: "2026-10-15",
+        dateModified: "2026-12-09",
         inLanguage: "es",
         isAccessibleForFree: true,
         mainEntityOfPage: `${siteUrl}${pagePath}`,
@@ -209,8 +214,8 @@ export default function ArgentinaTravelPage() {
           description="Para pasaporte argentino, comprueba primero si tu viaje entra en la exención vigente; después deja listos el itinerario, la conexión, los pagos, el hotel y el transporte del primer día."
           ctaLabel="Crear mi tarjeta de respaldo"
           ctaEventLabel="argentina_article_hero"
-          reviewedAt="2026-10-15"
-          reviewedLabel="Revisado el 15 de octubre de 2026"
+          reviewedAt="2026-12-09"
+          reviewedLabel="Revisado el 9 de diciembre de 2026"
           image={{
             src: coverImage,
             alt: "Preparación de un viaje desde Argentina a China con pasaporte, itinerario con escala, teléfono y mapa",
@@ -227,7 +232,7 @@ export default function ArgentinaTravelPage() {
               <div>
                 <h2 id="respuesta-rapida" className="text-xl font-black text-blue-950">¿Los argentinos necesitan visa para China?</h2>
                 <p className="mt-2 leading-7 text-blue-950">
-                  Para turismo, negocios, visitas a familiares o amigos, intercambios y tránsito de hasta 30 días, los titulares de pasaporte ordinario argentino pueden entrar sin visa hasta el 31 de diciembre de 2026, según el aviso de la Embajada de China en Argentina. Para trabajo, estudios, actividades periodísticas, una estancia prevista de más de 30 días o un documento distinto del pasaporte ordinario, consulta la visa que corresponda antes de viajar.
+                  Para turismo, negocios, visitas a familiares o amigos, intercambios y tránsito de hasta 30 días, los titulares de pasaporte ordinario argentino pueden entrar sin visa hasta el 31 de diciembre de 2028, según la Administración Nacional de Inmigración. Para trabajo, estudios, actividades periodísticas, una estancia prevista de más de 30 días o un documento distinto del pasaporte ordinario, consulta la visa que corresponda antes de viajar.
                 </p>
               </div>
             </div>
@@ -270,7 +275,7 @@ export default function ArgentinaTravelPage() {
 
           <ContentSection title="Visa para China desde Argentina: cuándo no la necesitas">
             <p>
-              <strong>Revisado el 15 de octubre de 2026</strong>, la Embajada de China en Argentina informa que los titulares de pasaporte ordinario argentino pueden entrar sin visa para turismo, negocios, visitas a familiares o amigos, intercambios y tránsito, siempre que la estadía no supere los 30 días. La vigencia anunciada para Argentina es hasta las 24:00 del 31 de diciembre de 2026. No es necesario presentar una declaración previa ante la Embajada si cumples las condiciones de la exención.
+              Según el aviso del 1 de diciembre de 2026 de la Administración Nacional de Inmigración, los titulares de pasaporte ordinario argentino pueden entrar sin visa para turismo, negocios, visitas a familiares o amigos, intercambios y tránsito, siempre que la estadía no supere los 30 días. La prórroga está vigente hasta el 31 de diciembre de 2028. No es necesario presentar una declaración previa ante la Embajada si cumples las condiciones de la exención.
             </p>
             <p className="mt-4">
               Esto no significa que todos los viajes estén cubiertos. La decisión final de entrada corresponde a las autoridades fronterizas. Trabajo, estudios, actividades periodísticas y estadías previstas de más de 30 días requieren revisar la visa correspondiente. Las preguntas frecuentes oficiales también recomiendan llevar documentos que demuestren el motivo del viaje, como pasajes, reservas de alojamiento o una invitación cuando corresponda.
@@ -299,7 +304,7 @@ export default function ArgentinaTravelPage() {
               height={1014}
               caption={
                 <>
-                  Captura del aviso publicado por la Embajada de China en Argentina el 4 de noviembre de 2025. Consulta el{` `}
+                  Captura histórica del aviso del 4 de noviembre de 2025, que indicaba el 31 de diciembre de 2026. Consulta el{` `}
                   <TrackedExternalLink
                     href="https://ar.china-embassy.gov.cn/esp/lszl/sggg/202511/t20251104_11746388.htm"
                     eventLabel="argentina_caption:visa_notice"
@@ -307,7 +312,10 @@ export default function ArgentinaTravelPage() {
                   >
                     aviso original
                   </TrackedExternalLink>
-                  {` `}antes de viajar.
+                  {" "}y la{" "}
+                  <TrackedExternalLink href={officialSources[0].href} eventLabel="argentina_caption:current_extension" className="font-bold text-blue-700 underline decoration-blue-300 underline-offset-2">
+                    prórroga vigente hasta el 31 de diciembre de 2028
+                  </TrackedExternalLink>.
                 </>
               }
             />

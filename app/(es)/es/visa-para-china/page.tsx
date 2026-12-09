@@ -10,18 +10,23 @@ import { TrackedLink } from "@/components/TrackedLink";
 const siteUrl = "https://chinatriptools.com";
 const pagePath = "/es/visa-para-china/";
 const coverImage = "/images/articles/visa-para-china/visa-para-china-cover.jpg";
-const reviewedAt = "2026-10-08";
+const reviewedAt = "2026-12-09";
 
 const officialSources = [
+  {
+    label: "Administración Nacional de Inmigración: prórroga de la exención para 49 países",
+    href: "https://en.nia.gov.cn/n147418/n147463/c243290/content.html",
+    note: "Aviso del 1 de diciembre de 2026. Prorroga hasta el 31 de diciembre de 2028 la exención unilateral de hasta 30 días para los 49 países de la lista."
+  },
   {
     label: "Administración Nacional de Inmigración: tránsito sin visa",
     href: "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
     note: "Países, puertos, zonas permitidas y condiciones del tránsito sin visa de 240 horas."
   },
   {
-    label: "Embajada de China en Argentina: prórroga de la exención",
+    label: "Embajada de China en Argentina: aviso histórico de 2025",
     href: "https://ar.china-embassy.gov.cn/esp/lszl/sggg/202511/t20251104_11746388.htm",
-    note: "Confirma la vigencia anunciada para Argentina, España y otros países hasta el 31 de diciembre de 2026."
+    note: "Documenta la prórroga anterior, hasta el 31 de diciembre de 2026, que figura en la captura de esta guía."
   },
   {
     label: "Embajada de China en España: preguntas frecuentes",
@@ -59,17 +64,17 @@ const faqs = [
   {
     question: "¿Los mexicanos necesitan visa para China?",
     answer:
-      "Para un viaje directo de turismo a China continental, el pasaporte ordinario mexicano no está cubierto por la exención unilateral de 30 días descrita en esta guía. México sí figura entre los países que pueden usar el tránsito sin visa de 240 horas cuando la ruta continúa hacia un tercer país o región y se cumplen todas las demás condiciones."
+      "Para un viaje directo de turismo a China continental, el pasaporte ordinario mexicano no figura entre los 49 países de la exención unilateral de 30 días prorrogada en diciembre de 2026. México sí figura entre los países que pueden usar el tránsito sin visa de 240 horas cuando la ruta continúa hacia un tercer país o región y se cumplen todas las demás condiciones."
   },
   {
     question: "¿Los españoles necesitan visado para China?",
     answer:
-      "A fecha del 8 de octubre de 2026, los titulares de pasaporte ordinario español pueden acogerse a la exención anunciada para determinados viajes de hasta 30 días, como turismo, negocios, visitas, intercambios o tránsito. La política publicada está sujeta a vigencia, por lo que debes volver a verificarla antes de viajar."
+      "Los titulares de pasaporte ordinario español pueden entrar sin visa hasta el 31 de diciembre de 2028 para turismo, negocios, visitas a familiares o amigos, intercambios o tránsito de hasta 30 días."
   },
   {
     question: "¿Los argentinos necesitan visa para China?",
     answer:
-      "A fecha del 8 de octubre de 2026, la Embajada de China en Argentina indica que los titulares de pasaporte ordinario argentino pueden entrar sin visa para determinados motivos y estancias de hasta 30 días. La prórroga publicada alcanza hasta el 31 de diciembre de 2026 y debe revisarse de nuevo antes del viaje."
+      "Los titulares de pasaporte ordinario argentino pueden entrar sin visa hasta el 31 de diciembre de 2028 para turismo, negocios, visitas a familiares o amigos, intercambios o tránsito de hasta 30 días."
   },
   {
     question: "¿Cuánto tiempo puedo estar en China sin visa?",
@@ -210,7 +215,7 @@ export default function ChinaVisaPage() {
           ctaLabel="Preparar mi primer día en China"
           ctaEventLabel="visa_article_hero:checker"
           reviewedAt={reviewedAt}
-          reviewedLabel="Revisado el 8 de octubre de 2026"
+          reviewedLabel="Revisado el 9 de diciembre de 2026"
           image={{
             src: coverImage,
             alt: "Pasaporte, itinerario y lista de comprobación antes de viajar a China",
@@ -333,7 +338,7 @@ export default function ChinaVisaPage() {
               <section className="rounded-lg border border-slate-200 bg-white p-5" aria-labelledby="situacion-mexico">
                 <h3 id="situacion-mexico" className="text-xl font-black text-slate-950">Pasaporte mexicano</h3>
                 <p className="mt-3 leading-7 text-slate-700">
-                  Para un viaje directo de turismo a China continental, el pasaporte ordinario mexicano no está incluido en la exención unilateral de 30 días descrita aquí. México sí aparece en la política de tránsito sin visa de 240 horas, pero solo cuando el itinerario continúa hacia un tercer país o región y cumple el resto de condiciones.
+                  Para un viaje directo de turismo a China continental, México no figura en la lista oficial de 49 países con exención unilateral de hasta 30 días. México sí aparece en la política de tránsito sin visa de 240 horas, pero solo cuando el itinerario continúa hacia un tercer país o región y cumple el resto de condiciones.
                 </p>
                 <TrackedLink
                   href="/es/viajar-a-china-desde-mexico/"
@@ -348,7 +353,7 @@ export default function ChinaVisaPage() {
               <section className="rounded-lg border border-slate-200 bg-white p-5" aria-labelledby="situacion-espana">
                 <h3 id="situacion-espana" className="text-xl font-black text-slate-950">Pasaporte español</h3>
                 <p className="mt-3 leading-7 text-slate-700">
-                  Los titulares de pasaporte ordinario español pueden acogerse a la exención vigente para determinados viajes de hasta 30 días, incluidos turismo, negocios, visitas, intercambios y tránsito. La prórroga oficial consultada alcanza hasta el 31 de diciembre de 2026; vuelve a comprobarla antes de salir.
+                  Los titulares de pasaporte ordinario español pueden entrar sin visa hasta el 31 de diciembre de 2028 para turismo, negocios, visitas a familiares o amigos, intercambios o tránsito de hasta 30 días.
                 </p>
                 <TrackedLink
                   href="/es/viajar-a-china-desde-espana/"
@@ -363,7 +368,7 @@ export default function ChinaVisaPage() {
               <section className="rounded-lg border border-slate-200 bg-white p-5" aria-labelledby="situacion-argentina">
                 <h3 id="situacion-argentina" className="text-xl font-black text-slate-950">Pasaporte argentino</h3>
                 <p className="mt-3 leading-7 text-slate-700">
-                  Los titulares de pasaporte ordinario argentino pueden acogerse a la exención vigente para determinados motivos y estancias de hasta 30 días. La Embajada de China en Argentina publicó una prórroga hasta el 31 de diciembre de 2026.
+                  Los titulares de pasaporte ordinario argentino pueden entrar sin visa hasta el 31 de diciembre de 2028 para turismo, negocios, visitas a familiares o amigos, intercambios o tránsito de hasta 30 días.
                 </p>
                 <TrackedLink
                   href="/es/viajar-a-china-desde-argentina/"
@@ -386,9 +391,9 @@ export default function ChinaVisaPage() {
             </aside>
           </ContentSection>
 
-          <ContentSection title="Un ejemplo de aviso oficial de exención">
+          <ContentSection title="Aviso histórico sobre la exención">
             <p>
-              Este aviso de la Embajada de China en Argentina confirma la prórroga hasta finales de 2026 para 45 países, entre ellos Argentina y España, y resume los motivos cubiertos y el límite de 30 días. No es una lista universal de todas las políticas de entrada.
+              El aviso de 2025 recogía la prórroga anterior para 45 países, entre ellos Argentina y España. El aviso del 1 de diciembre de 2026 amplía la vigencia hasta el 31 de diciembre de 2028 para los 49 países de su lista.
             </p>
             <figure className="mt-6 overflow-hidden rounded-lg border border-slate-200 bg-white">
               <Image
@@ -400,7 +405,7 @@ export default function ChinaVisaPage() {
                 sizes="(max-width: 896px) calc(100vw - 32px), 896px"
               />
               <figcaption className="border-t border-slate-200 px-4 py-3 text-sm leading-6 text-slate-500">
-                Captura del aviso publicado por la Embajada de China en Argentina el 4 de noviembre de 2025. Consulta el{` `}
+                Captura histórica del aviso del 4 de noviembre de 2025, que indicaba el 31 de diciembre de 2026. Consulta el{` `}
                 <TrackedExternalLink
                   href="https://ar.china-embassy.gov.cn/esp/lszl/sggg/202511/t20251104_11746388.htm"
                   eventLabel="visa_caption:argentina_notice"
@@ -408,7 +413,10 @@ export default function ChinaVisaPage() {
                 >
                   aviso original
                 </TrackedExternalLink>
-                {` `}antes de viajar.
+                {" "}y la{" "}
+                <TrackedExternalLink href={officialSources[0].href} eventLabel="visa_caption:current_extension" className="font-bold text-blue-700 underline decoration-blue-300 underline-offset-2">
+                  prórroga vigente hasta el 31 de diciembre de 2028
+                </TrackedExternalLink>.
               </figcaption>
             </figure>
           </ContentSection>
@@ -460,7 +468,7 @@ export default function ChinaVisaPage() {
 
           <ContentSection title="Fuentes oficiales y fecha de revisión">
             <p>
-              Esta guía fue revisada el 8 de octubre de 2026. Resume información pública para ayudarte a encontrar la regla aplicable, pero no sustituye una decisión consular o fronteriza. Reabre la fuente correspondiente pocos días antes del viaje.
+              Esta guía fue revisada el 9 de diciembre de 2026. Resume información pública para ayudarte a encontrar la regla aplicable, pero no sustituye una decisión consular o fronteriza. Reabre la fuente correspondiente pocos días antes del viaje.
             </p>
             <div className="mt-5">
               <SourceLinks />
