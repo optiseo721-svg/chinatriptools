@@ -14,6 +14,8 @@ const officialForm = "https://s.nia.gov.cn/ArrivalCardFillingPC/";
 const instructions = "https://es.nia.gov.cn/n32407/n32456/c191584/content.html";
 const exemptions = "https://s.nia.gov.cn/zwfwpt/foreignBus/arrival-card/apply";
 const screenshot = "/images/articles/viajar-a-china-desde-mexico/arrival-card-instructions.png";
+const cover = "/images/articles/tarjeta-de-llegada-a-china/arrivals-cover.png";
+const coverAlt = "Viajera con maleta rumbo al control de inmigración en una terminal de llegadas";
 const linkStyle = "font-bold text-blue-700 underline underline-offset-2";
 
 export const metadata: Metadata = {
@@ -28,9 +30,9 @@ export const metadata: Metadata = {
     type: "article",
     locale: "es_ES",
     siteName: "China Trip Tools",
-    images: [{ url: screenshot, width: 2532, height: 1512, alt: "Instrucciones del portal oficial de la tarjeta de llegada" }]
+    images: [{ url: cover, width: 1672, height: 941, alt: coverAlt }]
   },
-  twitter: { card: "summary_large_image", title, description, images: [screenshot] }
+  twitter: { card: "summary_large_image", title, description, images: [cover] }
 };
 
 const fields = [
@@ -56,7 +58,7 @@ export default function ArrivalCardPage() {
     headline: title,
     description,
     mainEntityOfPage: new URL(path, "https://chinatriptools.com").href,
-    image: new URL(screenshot, "https://chinatriptools.com").href,
+    image: new URL(cover, "https://chinatriptools.com").href,
     inLanguage: "es",
     dateModified: reviewedAt,
     author: { "@type": "Organization", name: "China Trip Tools" }
@@ -78,6 +80,7 @@ export default function ArrivalCardPage() {
             <p className="mt-4 text-sm text-slate-600">
               Equipo editorial de China Trip Tools · <time dateTime={reviewedAt}>Revisado el 7 de diciembre de 2026</time>
             </p>
+            <Image src={cover} alt={coverAlt} width={1672} height={941} priority className="mt-6 h-auto w-full rounded-xl" />
           </header>
 
           <ContentSection title="Quién debe rellenarla y quién está exento">
